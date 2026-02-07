@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Диваны - LUXE FURNITURE</title>
+    <link rel="stylesheet" href="style-furniture.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        .category-header {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 60px 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        
+        .category-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .category-description {
+            max-width: 800px;
+            margin: 0 auto;
+            color: #7f8c8d;
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 40px;
+            margin: 50px 0;
+        }
+        
+        .product-card {
+            background-color: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .product-image {
+            height: 250px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .product-info {
+            padding: 25px;
+        }
+        
+        .product-info h3 {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .product-desc {
+            color: #7f8c8d;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .product-price {
+            color: #d4a574;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .product-features {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        
+        .product-features li {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .product-features i {
+            color: #d4a574;
+            margin-right: 10px;
+        }
+        
+        .add-to-cart {
+            background-color: #2c3e50;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+        
+        .add-to-cart:hover {
+            background-color: #d4a574;
+        }
+        
+        .back-button {
+            display: inline-block;
+            background-color: transparent;
+            color: #2c3e50;
+            border: 2px solid #2c3e50;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 40px 0;
+            transition: all 0.3s;
+        }
+        
+        .back-button:hover {
+            background-color: #2c3e50;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <!-- Фоновое изображение -->
+    <div class="background-image" style="background-image: url('https://images.unsplash.com/photo-1540574163026-643ea20ade25?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')"></div>
+
+    <div class="container">
+        <!-- Шапка -->
+        <header>
+            <div class="logo">
+                <h1>LUXE FURNITURE</h1>
+                <p class="tagline">Коллекция диванов</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="stulya.html">Стулья</a></li>
+                    <li><a href="kresla.html">Кресла</a></li>
+                    <li><a href="stoly.html">Столы</a></li>
+                    <li><a href="kuhnya.html">Кухни</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Основной контент -->
+        <main>
+            <!-- Заголовок категории -->
+            <section class="category-header">
+                <h1>Диваны</h1>
+                <p class="category-description">
+                    Угловые, прямые, модульные диваны и софы для гостиной любой площади. 
+                    Более 30 моделей в наличии с возможностью индивидуального пошива.
+                </p>
+            </section>
+
+            <!-- Товары -->
+            <section class="products-section">
+                <h2 class="section-title">Коллекция диванов</h2>
+                
+                <div class="products-grid">
+                    <!-- Диван 1 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1540574163026-643ea20ade25?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')"></div>
+                        <div class="product-info">
+                            <h3>Диван "Милан" угловой</h3>
+                            <p class="product-desc">Угловой диван с ортопедическим основанием и ящиком для хранения</p>
+                            <div class="product-price">450 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> Угловая конструкция</li>
+                                <li><i class="fas fa-check"></i> Ящик для хранения</li>
+                                <li><i class="fas fa-check"></i> Съемные чехлы</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Диван 2 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1567016432779-094069958ea5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')"></div>
+                        <div class="product-info">
+                            <h3>Диван "Стокгольм" прямой</h3>
+                            <p class="product-desc">Прямой трехместный диван в скандинавском стиле</p>
+                            <div class="product-price">320 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> Деревянные ножки</li>
+                                <li><i class="fas fa-check"></i> Экокожа</li>
+                                <li><i class="fas fa-check"></i> Минимализм</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Диван 3 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')"></div>
+                        <div class="product-info">
+                            <h3>Модульный диван "Токио"</h3>
+                            <p class="product-desc">Модульная система из 5 элементов с различными конфигурациями</p>
+                            <div class="product-price">680 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> 5 модулей</li>
+                                <li><i class="fas fa-check"></i> Любая конфигурация</li>
+                                <li><i class="fas fa-check"></i> Велюровая обивка</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Диван 4 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('data:image/jpeg;base64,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')"></div>
+                        <div class="product-info">
+                            <h3>Диван-кровать "Осло"</h3>
+                            <p class="product-desc">Трансформирующийся диван с ортопедическим матрасом</p>
+                            <div class="product-price">390 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> Раскладной механизм</li>
+                                <li><i class="fas fa-check"></i> Ортопедический матрас</li>
+                                <li><i class="fas fa-check"></i> Бельевой ящик</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Диван 5 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1599696848652-f0ff23bc911f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')"></div>
+                        <div class="product-info">
+                            <h3>Канапе "Венеция"</h3>
+                            <p class="product-desc">Элегантное двухместное канапе с резными ножками</p>
+                            <div class="product-price">280 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> Резные ножки</li>
+                                <li><i class="fas fa-check"></i> Жаккардовая ткань</li>
+                                <li><i class="fas fa-check"></i> Классический стиль</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Диван 6 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1538688525198-9b88f6f53126?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')"></div>
+                        <div class="product-info">
+                            <h3>Диван "Барселона"</h3>
+                            <p class="product-desc">Кожаный диван в стиле модерн с хромированными ножками</p>
+                            <div class="product-price">750 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> Натуральная кожа</li>
+                                <li><i class="fas fa-check"></i> Хромированные ножки</li>
+                                <li><i class="fas fa-check"></i> Современный дизайн</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Кнопка назад -->
+            <div style="text-align: center; margin: 60px 0;">
+                <a href="index.html" class="back-button">
+                    <i class="fas fa-arrow-left"></i> Вернуться на главную
+                </a>
+            </div>
+        </main>
+
+        <!-- Подвал -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>LUXE FURNITURE</h3>
+                    <p>Элитная мебель для вашего дома</p>
+                </div>
+                <div class="footer-menu">
+                    <h4>Категории</h4>
+                    <a href="stulya.html">Стулья</a>
+                    <a href="divany.html">Диваны</a>
+                    <a href="kresla.html">Кресла</a>
+                    <a href="stoly.html">Столы</a>
+                    <a href="kuhnya.html">Кухонные гарнитуры</a>
+                </div>
+                <div class="footer-menu">
+                    <h4>Контакты</h4>
+                    <a href="index.html#contact">Адрес</a>
+                    <a href="index.html#contact">Телефон</a>
+                    <a href="index.html#contact">Email</a>
+                    <a href="index.html#contact">Часы работы</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="copyright">© 2023 LUXE FURNITURE. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <script src="script-furniture.js"></script>
+</body>
+</html>

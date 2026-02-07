@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спальни - LUXE FURNITURE</title>
+    <link rel="stylesheet" href="style-furniture.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        .category-header {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 60px 40px;
+            border-radius: 15px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        
+        .category-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .category-description {
+            max-width: 800px;
+            margin: 0 auto;
+            color: #7f8c8d;
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 40px;
+            margin: 50px 0;
+        }
+        
+        .product-card {
+            background-color: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .product-image {
+            height: 250px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .product-info {
+            padding: 25px;
+        }
+        
+        .product-info h3 {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .product-desc {
+            color: #7f8c8d;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .product-price {
+            color: #d4a574;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .product-features {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        
+        .product-features li {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .product-features i {
+            color: #d4a574;
+            margin-right: 10px;
+        }
+        
+        .add-to-cart {
+            background-color: #2c3e50;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+        
+        .add-to-cart:hover {
+            background-color: #d4a574;
+        }
+        
+        .back-button {
+            display: inline-block;
+            background-color: transparent;
+            color: #2c3e50;
+            border: 2px solid #2c3e50;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 40px 0;
+            transition: all 0.3s;
+        }
+        
+        .back-button:hover {
+            background-color: #2c3e50;
+            color: #fff;
+        }
+        
+        .bed-size {
+            background-color: #f8f5f0;
+            padding: 10px 15px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <!-- Фоновое изображение -->
+    <div class="background-image" style="background-image: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')"></div>
+
+    <div class="container">
+        <!-- Шапка -->
+        <header>
+            <div class="logo">
+                <h1>LUXE FURNITURE</h1>
+                <p class="tagline">Коллекция спален</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="stulya.html">Стулья</a></li>
+                    <li><a href="divany.html">Диваны</a></li>
+                    <li><a href="kresla.html">Кресла</a></li>
+                    <li><a href="stoly.html">Столы</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="category-header">
+                <h1>Спальни</h1>
+                <p class="category-description">
+                    Кровати, шкафы, комоды и туалетные столики для спальни. 
+                    Готовые гарнитуры и отдельные предметы мебели для вашей спальни.
+                </p>
+            </section>
+
+            <section class="products-section">
+                <h2 class="section-title">Коллекция спален</h2>
+                
+                <div class="products-grid">
+                    <!-- Спальня 1 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')"></div>
+                        <div class="product-info">
+                            <h3>Спальня "Нео-классика"</h3>
+                            <div class="bed-size">Кровать 160x200 см</div>
+                            <p class="product-desc">Гарнитур для спальни в классическом стиле с резными элементами</p>
+                            <div class="product-price">850 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> Кровать 160x200</li>
+                                <li><i class="fas fa-check"></i> 2 прикроватные тумбы</li>
+                                <li><i class="fas fa-check"></i> Шкаф-купе</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Спальня 2 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')"></div>
+                        <div class="product-info">
+                            <h3>Кровать "Модерн"</h3>
+                            <div class="bed-size">Кровать 180x200 см</div>
+                            <p class="product-desc">Кровать из массива дуба с мягким изголовьем</p>
+                            <div class="product-price">320 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> Массив дуба</li>
+                                <li><i class="fas fa-check"></i> Мягкое изголовье</li>
+                                <li><i class="fas fa-check"></i> Ортопедическое основание</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Спальня 3 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1505693314120-0d443867891c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')"></div>
+                        <div class="product-info">
+                            <h3>Шкаф-купе "Слайд"</h3>
+                            <div class="bed-size">Шкаф 240x240 см</div>
+                            <p class="product-desc">Вместительный шкаф-купе с зеркальными фасадами</p>
+                            <div class="product-price">450 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> Зеркальные фасады</li>
+                                <li><i class="fas fa-check"></i> Система купе</li>
+                                <li><i class="fas fa-check"></i> Внутренняя подсветка</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Спальня 4 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('data:image/jpeg;base64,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')"></div>
+                        <div class="product-info">
+                            <h3>Комод "Винтаж"</h3>
+                            <div class="bed-size">Комод 120x80 см</div>
+                            <p class="product-desc">Деревянный комод с 6 ящиками в винтажном стиле</p>
+                            <div class="product-price">180 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> 6 выдвижных ящиков</li>
+                                <li><i class="fas fa-check"></i> Фурнитура под бронзу</li>
+                                <li><i class="fas fa-check"></i> Состаренное дерево</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Спальня 5 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('data:image/jpeg;base64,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')"></div>
+                        <div class="product-info">
+                            <h3>Туалетный столик "Глория"</h3>
+                            <div class="bed-size">Столик 140x60 см</div>
+                            <p class="product-desc">Туалетный столик с зеркалом и ящиками для косметики</p>
+                            <div class="product-price">220 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> Большое зеркало</li>
+                                <li><i class="fas fa-check"></i> 4 ящика</li>
+                                <li><i class="fas fa-check"></i> LED подсветка</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Спальня 6 -->
+                    <div class="product-card">
+                        <div class="product-image" style="background-image: url('data:image/jpeg;base64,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')"></div>
+                        <div class="product-info">
+                            <h3>Прикроватная тумба "Мини"</h3>
+                            <div class="bed-size">Тумба 50x50 см</div>
+                            <p class="product-desc">Небольшая прикроватная тумба с 2 ящиками</p>
+                            <div class="product-price">65 000 ₸</div>
+                            <ul class="product-features">
+                                <li><i class="fas fa-check"></i> 2 выдвижных ящика</li>
+                                <li><i class="fas fa-check"></i> Верхняя полка</li>
+                                <li><i class="fas fa-check"></i> Современный дизайн</li>
+                            </ul>
+                            <button class="add-to-cart">Добавить в корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <div style="text-align: center; margin: 60px 0;">
+                <a href="index.html" class="back-button">
+                    <i class="fas fa-arrow-left"></i> Вернуться на главную
+                </a>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>LUXE FURNITURE</h3>
+                    <p>Элитная мебель для вашего дома</p>
+                </div>
+                <div class="footer-menu">
+                    <h4>Категории</h4>
+                    <a href="stulya.html">Стулья</a>
+                    <a href="divany.html">Диваны</a>
+                    <a href="kresla.html">Кресла</a>
+                    <a href="stoly.html">Столы</a>
+                    <a href="kuhnya.html">Кухонные гарнитуры</a>
+                </div>
+                <div class="footer-menu">
+                    <h4>Контакты</h4>
+                    <a href="index.html#contact">Адрес</a>
+                    <a href="index.html#contact">Телефон</a>
+                    <a href="index.html#contact">Email</a>
+                    <a href="index.html#contact">Часы работы</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="copyright">© 2023 LUXE FURNITURE. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <script src="script-furniture.js"></script>
+</body>
+</html>
